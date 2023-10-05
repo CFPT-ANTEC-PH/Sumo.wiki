@@ -1,1 +1,1 @@
-Welcome to the Sumo wiki!
+# Page de garde!!
